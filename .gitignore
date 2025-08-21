@@ -1,0 +1,38 @@
+# macOS system files
+.DS_Store
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Logs
+/logs/
+*.log
+/Users/ashishsingh/Desktop/ML/log/
+
+
+
+
+# Model files (if big)
+/models/
+*.h5
+*.pkl
+*.joblib
+
+# VSCode / IDE settings
+.vscode/
+.idea/
+
+# OS / other junk files
+Thumbs.db
